@@ -54,7 +54,7 @@ def main():
         print("Error: CSV contains null values in 'km' or 'price'")
         sys.exit(1)
 
-    theta0, theta1 = train_model(df, learning_rate=0.001, iterations=1000)
+    theta0, theta1 = train_model(df, learning_rate=0.01, iterations=1000)
 
     with open('theta.json', 'w') as f:
         json.dump({'theta0': theta0, 'theta1': theta1}, f)
