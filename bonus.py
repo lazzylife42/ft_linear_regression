@@ -4,6 +4,8 @@ import json
 import numpy as np
 import pandas as pd
 import matplotlib.pyplot as plt
+from matplotlib.widgets import Slider
+
 
 def plot_distribution(df: pd.DataFrame):
 	"""Plot the data to see distribution"""
@@ -102,6 +104,7 @@ def main():
 	r2 = calculate_r_squared(df["price"], y_hat)
 	print(f"R² : {r2:.4f}")
 	plot_comparison(df, theta['theta0'], theta['theta1'])
+
 
 if __name__ == "__main__":
 	main()
